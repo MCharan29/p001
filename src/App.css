@@ -1,0 +1,8 @@
+.app p{
+    color: rgb(27, 13, 6);
+    font-size:larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+div{
+    background-color: darkcyan;
+}
